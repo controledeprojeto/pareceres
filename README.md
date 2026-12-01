@@ -1,4 +1,3 @@
-# Andamento dos Pareceres — LC Engenharia Solar
+# Endereço antigo
 
-Página de consulta da etapa de cada cliente junto à Cemig, para consultores e equipe.
-A página é o arquivo `index.html`, publicada pelo GitHub Pages.
+A página da LC agora fica no repositório lcengenhariasolar.
